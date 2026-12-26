@@ -1,6 +1,9 @@
 .venv/
 __pycache__/
 modelos/
+datos/
+build/
+dist/
 *.log
 .claude/
 *.srt

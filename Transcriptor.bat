@@ -4,4 +4,4 @@ if not exist .venv (
   python -m venv .venv
   .venv\Scripts\python -m pip install -r requirements.txt
 )
-start "" .venv\Scripts\pythonw.exe app.py
+start "" .venv\Scripts\pythonw.exe -m transcriptor
